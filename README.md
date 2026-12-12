@@ -30,6 +30,7 @@
 | Certification | Issued by | Proof |
 | --- | --- | --- |
 | Building AI Agents with MongoDB | MongoDB | [Verified badge on Credly](https://www.credly.com/badges/1beff1d2-2f2b-4998-9854-786e1520f898/public_url) |
+| Create Image Captioning Models (Google Cloud course) | Simplilearn SkillUp | [Completion certificate](https://simpli-web.app.link/e/blTeuLrCN8b) |
 | Introduction to Generative AI | Google | [Completion badge on Google Skills](https://www.skills.google/public_profiles/55815254-2979-4fd9-9d2d-3b34cc2f481a/badges/30277636) |
 | Youth Leadership Program (Speech) | Toastmasters International | Certificate |
 
