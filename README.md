@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://ssrineel5.github.io"><img src="https://img.shields.io/badge/Portfolio-ssrineel5.github.io-FF6A4D?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://devpost.com/ssrineel5"><img src="https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost"></a>
   <a href="mailto:ssrineel5@gmail.com"><img src="https://img.shields.io/badge/Email-0F6E66?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -24,12 +25,21 @@
 - **Competition rocket design** for the American Rocketry Challenge (ARC), using OpenRocket.
 - **Arduino circuits** with my school's Circuitry Club.
 
+### Certifications
+
+| Certification | Issued by | Proof |
+| --- | --- | --- |
+| Building AI Agents with MongoDB | MongoDB | [Verified badge on Credly](https://www.credly.com/badges/1beff1d2-2f2b-4998-9854-786e1520f898/public_url) |
+| Introduction to Generative AI | Google | Completion badge |
+| Youth Leadership Program (Speech) | Toastmasters International | Certificate |
+
 ### Tools I use
 
 <p>
   <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML">
   <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" alt="CSS">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
   <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code">
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
@@ -42,4 +52,13 @@
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/AI%20Agents-111111?style=flat-square&logo=openai&logoColor=white" alt="AI Agents">
 </p>
+
+### Activities
+
+Rocketry Club · Circuitry Club · CENG · SkillsUSA · USTA tennis · Youth basketball coach at Prolific Hoops
+
+---
+
+<p align="center"><i>Always building. See everything at <a href="https://ssrineel5.github.io">ssrineel5.github.io</a></i></p>
