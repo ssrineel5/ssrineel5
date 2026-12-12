@@ -1,11 +1,12 @@
 <h1 align="center">Hi, I'm Srineel Raghavendra</h1>
 
 <p align="center">
-  <b>Student developer building websites, AI tools, and engineering projects</b><br>
+  <b>Founder of <a href="https://apogy.app">Apogy Labs</a> · student developer building websites, AI tools, and engineering projects</b><br>
   Mountain House, California · Class of 2030
 </p>
 
 <p align="center">
+  <a href="https://apogy.app"><img src="https://img.shields.io/badge/Apogy%20Labs-apogy.app-3048FF?style=for-the-badge&logoColor=white" alt="Apogy Labs"></a>
   <a href="https://ssrineel5.github.io"><img src="https://img.shields.io/badge/Portfolio-ssrineel5.github.io-FF6A4D?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://ssrineel5.github.io/asteroid-defense/"><img src="https://img.shields.io/badge/Live%20demo-Asteroid%20Defense-35C2B1?style=for-the-badge&logo=nasa&logoColor=white" alt="Asteroid Defense live demo"></a>
   <a href="https://devpost.com/ssrineel5"><img src="https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost"></a>
@@ -22,6 +23,7 @@
 
 ### What I'm working on
 
+- **[Apogy Labs](https://apogy.app)**, the studio I founded in 2026. We build websites, apps, and tools that keep clubs, teams, and small businesses in sync: signups, scheduling, progress boards, and more. Follow along at [@apogy.app](https://instagram.com/apogy.app).
 - **Live NASA Asteroid Defense & Impact Simulator** ([try it live](https://ssrineel5.github.io/asteroid-defense/)). A web app that uses live NASA asteroid data to simulate an impact and test a DART-style deflection mission. Built with my partner Sashan Santhosh for the MHHS STEAM Fair, January 2027.
 - **Competition rocket design** for the American Rocketry Challenge (ARC), using OpenRocket.
 - **Arduino circuits** with my school's Circuitry Club.
