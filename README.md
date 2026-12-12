@@ -30,6 +30,7 @@
 
 | Certification | Issued by | Proof |
 | --- | --- | --- |
+| Social Media Marketing | HP LIFE · HP Foundation | [Completion certificate](https://www.life-global.org/certificate/9cab7a62-6b07-47fe-8963-0abebd74bf12) |
 | An Introduction to Nature, Business, and Finance | UNDP · Learning for Nature | [Completion certificate](https://ssrineel5.github.io/certs/undp-nature-business-finance.jpg) |
 | Building AI Agents with MongoDB | MongoDB | [Verified badge on Credly](https://www.credly.com/badges/1beff1d2-2f2b-4998-9854-786e1520f898/public_url) |
 | Create Image Captioning Models (Google Cloud course) | Simplilearn SkillUp | [Completion certificate](https://simpli-web.app.link/e/blTeuLrCN8b) |
